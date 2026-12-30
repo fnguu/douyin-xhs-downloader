@@ -26,7 +26,7 @@ Android 端 Flutter 应用：粘贴抖音 / 小红书分享链接，解析并保
 
 ## 下载安装
 
-到 [Releases](../../releases) 下载 APK：
+到 [Releases](https://github.com/fnguu/douyin-xhs-downloader/releases) 下载 APK：
 
 | 文件 | 适用 |
 |---|---|
