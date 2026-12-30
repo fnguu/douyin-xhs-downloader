@@ -1,0 +1,33 @@
+# --- 构建产物 / 依赖缓存 ---
+xhsdy_app/build/
+xhsdy_app/dist/
+xhsdy_app/.dart_tool/
+xhsdy_app/.flutter-plugins-dependencies
+xhsdy_app/android/.gradle/
+xhsdy_app/android/.kotlin/
+xhsdy_app/android/build/
+xhsdy_app/android/local.properties
+xhsdy_app/.idea/
+*.iml
+
+# --- 签名文件：只留本地，绝不进仓库 ---
+xhsdy_app/android/key.properties
+xhsdy_app/android/app/*.jks
+xhsdy_app/android/app/*.keystore
+*.jks
+*.keystore
+key.properties
+
+# --- 下载下来的媒体与接口抓包数据（含临时 token） ---
+**/out/
+**/imgtest/
+douyin_parse/*.json
+xhs_parse/out/
+
+# --- 其他 ---
+.workbuddy/
+*.apk
+*.mp4
+*.log
+.DS_Store
+Thumbs.db
